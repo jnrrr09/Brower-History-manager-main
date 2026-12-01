@@ -1438,18 +1438,156 @@ body {
 }
 
 @media (max-width: 860px) {
-    .main-container {
-        grid-template-columns: 1fr;
-        grid-template-rows: 1fr auto;
-        overflow-y: auto;
+    body {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
     }
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        flex: 1 0 auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .browser-window {
+        flex: none;
+        min-height: 70vh;
+        min-height: 70dvh;
+    }
+
     .side-panel {
+        flex: none;
         min-height: 480px;
     }
+
     .home-quick-grid {
         grid-template-columns: 1fr;
     }
     .page-insights-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .app-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+    .logo-area {
+        min-width: 0;
+    }
+
+    .logo-text h1 {
+        font-size: 1rem;
+    }
+
+    .dsa-tag {
+        font-size: 0.62rem;
+    }
+
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .project-info-tag {
+        font-size: 0.68rem;
+        padding: 5px 8px;
+    }
+
+    .btn {
+        padding: 7px 10px;
+    }
+
+    .main-container {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .browser-window {
+        min-height: 72vh;
+        min-height: 72dvh;
+        border-radius: var(--radius-md);
+    }
+
+    .window-titlebar {
+        padding: 8px 10px 0;
+        gap: 8px;
+    }
+
+    .browser-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
+    .nav-buttons {
+        justify-content: space-between;
+    }
+
+    .nav-btn {
+        padding: 6px 8px;
+    }
+
+    .url-bar-container {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #urlInput {
+        min-width: 0;
+    }
+
+    .visit-btn {
+        padding: 7px 14px;
+    }
+
+    .browser-viewport {
+        min-height: 300px;
+        padding: 16px 12px;
+    }
+
+    .home-screen {
+        padding: 28px 8px;
+    }
+
+    .home-screen h2 {
+        font-size: 1.35rem;
+    }
+
+    .browser-statusbar {
+        flex-wrap: wrap;
+        gap: 4px 10px;
+        padding: 6px 10px;
+    }
+
+    .status-center {
+        display: none;
+    }
+
+    .panel-tab-header {
+        overflow-x: auto;
+    }
+
+    .panel-tab {
+        white-space: nowrap;
+    }
+
+    .panel-content-body {
+        padding: 12px;
+    }
+
+    .pane-header {
+        flex-wrap: wrap;
     }
 }
